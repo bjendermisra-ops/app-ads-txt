@@ -1,0 +1,24 @@
+{
+  "id": 174,
+  "icon": "/dynamic_game_moto_x3m_bike_race/icon.jpg",
+  "image": "https://res.cheerfulgames2023.com/sg/res/jpg/05/74/4fb23ee3911bdb933fb7fa48b465-nso2.jpg?x-oss-process=style/hq",
+  "jump_type": "webview",
+  "jump_info": {
+    "url": "http://127.0.0.1:%d/dynamic_game_moto_x3m_bike_race/index.html"
+  },
+  "publisher": "yanque",
+  "title": "Moto X3M Bike Race Game",
+  "category": "Racing",
+  "play": 1005389,
+  "is_horizontal": 1,
+  "banner_info": {
+    "url": "https://res.cheerfulgames2023.com/sg/res/jpg/a2/b3/fa6dfd1fb8aeadbd5870d538d5b7-x1f1.jpg?x-oss-process=style/hq"
+  },
+  "vertical_info": {
+    "url": "/dynamic_game_moto_x3m_bike_race/vertical.jpg"
+  },
+  "desc": "Moto X3M brings awesome bike racing with beautifully crafted levels straight to your phone. So pick up your motorcycle, put on your helmet, spend some airtime on obstacles and beat the clock on amazing off-road tracks.",
+  "pictures": [
+    "https://res.cheerfulgames2023.com/sg/res/jpg/a2/b3/fa6dfd1fb8aeadbd5870d538d5b7-x1f1.jpg?x-oss-process=style/hq"
+  ]
+}

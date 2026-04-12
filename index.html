@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta http-equiv="content-type" content="text/html; charset=UTF8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="viewport" content="height=device-height, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui, viewport-fit=cover" />
+
+    <title>Moto</title>
+    <style>
+        body, html {
+            padding: 0;
+            margin: 0;
+            overflow: hidden;
+            position: fixed;
+            width: 100%;
+            height: 100%;
+        }
+
+    @media screen and  (orientation:  portrait){
+        body {
+            transform: rotate(90deg);
+            transform-origin:0 0;
+
+            width: 100vh;
+            height: 100vw;
+
+            top: 0;
+            left: 100vw;
+        }
+    }
+  </style>
+</head>
+<body>
+<script src="playit_sdk.js"></script>
+<div style="position: fixed;width: 100%;height: 100%">
+    <iframe allowfullscreen scrolling="no" src="game.html"
+            style="position: fixed;top: 0;left: 0;width: 100%;height: 100%;border: 0"></iframe>
+</div>
+</body>
+</html>
